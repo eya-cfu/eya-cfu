@@ -3,13 +3,11 @@
 
 - 🔭 I like working on **Big Data processing pipelines.**
 
-- 👯 I’m looking to work on **DevOps, Cloud solutions, or Systems Engineering.**
+- 👯 I’m looking to work on **Agri-tech, sustainable fasion, or eco-construction** projects (involving tech).
 
-- 💬 Ask me about **Java, Cloud Computing, and SRE.**
+- 💬 Ask me about **SRE, running a global network, or monitoring AI agents**.
 
-- 📫 How to reach me **eya.zaoui@insat.ucar.tn.**
-
-- 📄 Know about my experiences in my [resume.](https://drive.google.com/file/d/1Mb0R6s2l6e2LhNKbkW_O6S5ux9UEzSek/view?usp=drivesdk)
+- 📫 Reach me at **eyaz0@protonmail.com**
 
 
 <h3 align="left">Connect with me:</h3>
